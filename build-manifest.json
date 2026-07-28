@@ -5,7 +5,7 @@
   "adsense_code": "excluded",
   "html_page_count": 14,
   "file_count": 22,
-  "artifact_tree_sha256": "eb0bea680119f3a1f602ec7344d93a48488d80af3f0df26b7ec6428a750e24d3",
+  "artifact_tree_sha256": "b11aa5c0e0d66ddd44a4d7da50e5ae269a8bf3adb22d8b3d3f59a2777ac4b805",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
@@ -44,8 +44,8 @@
     },
     {
       "path": "articles/hyundai-department-store-vip-2027/index.html",
-      "sha256": "f86cdec61c451560941e92fafebba529c1eb986f13e11a6864b2a94bc77c9e3c",
-      "bytes": 25905
+      "sha256": "cc1fb85035522fdd2790fa88c831595fbcf2a7600cb79ad06836bd5472f7677c",
+      "bytes": 25904
     },
     {
       "path": "articles/lotte-department-store-vip-2027/index.html",
@@ -59,8 +59,8 @@
     },
     {
       "path": "articles/shinsegae-department-store-vip-2027/index.html",
-      "sha256": "37911d68d829c2e917ac7e479ea6326763d9736b1fe086bb370e84d7f5fbe9ae",
-      "bytes": 32882
+      "sha256": "d5c60335e62f25f7510958035da4c6aaf53879b405e7c38bfeb6b35545ed2c74",
+      "bytes": 32902
     },
     {
       "path": "assets/css/styles.css",
