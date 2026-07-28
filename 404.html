@@ -13,23 +13,18 @@
 <body>
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="/" aria-label="확인생활 홈">
-        <span class="brand-mark" aria-hidden="true">ㅎ</span><span>확인생활</span>
-      </a>
-      <nav class="main-nav" aria-label="주요 메뉴">
-        <a href="/categories/membership/">멤버십</a>
-        <a href="/sources/">쓴 자료</a>
-        <a href="/about/">소개</a>
-      </nav>
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="확인생활 홈"><span class="brand-mark" aria-hidden="true">ㅎ</span><span>확인생활</span></a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-menu" aria-label="메뉴 열기">메뉴</button>
+      <nav class="site-nav" id="site-menu" data-menu aria-label="주요 메뉴"><a href="/categories/membership/">멤버십·VIP</a><a href="/about/">소개</a><a href="/methodology/">만드는 법</a><a href="/sources/">쓴 자료</a></nav>
     </div>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="section">
       <div class="container narrow">
         <p class="kicker">404</p>
         <h1>이 주소에는 페이지가 없습니다</h1>
-        <p>주소를 다시 확인하거나 홈에서 최근 글을 찾아보세요. 삭제되거나 격리된 글을 다른 페이지로 몰래 돌려보내지는 않습니다.</p>
+        <p>주소를 다시 확인하거나 홈에서 최근 글을 찾아보세요. 삭제되거나 보류된 글을 다른 페이지로 자동 이동시키지 않습니다.</p>
         <p><a class="button" href="/">홈으로 돌아가기</a></p>
       </div>
     </section>
@@ -40,5 +35,6 @@
       <div class="footer-bottom"><span>© 2026 확인생활</span><a href="/corrections/">수정 요청</a></div>
     </div>
   </footer>
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

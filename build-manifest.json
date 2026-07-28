@@ -4,8 +4,8 @@
   "search_indexing": "blocked",
   "adsense_code": "excluded",
   "html_page_count": 14,
-  "file_count": 24,
-  "artifact_tree_sha256": "ee6c4b202b49ae8ee36068b5f6ca11cd94d8c74b6132cbe2048225597f73d757",
+  "file_count": 22,
+  "artifact_tree_sha256": "313261cd57c12dd7491327bb000c36b81b7a48041506c8c3dcf54b587cb25b2d",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
@@ -24,58 +24,48 @@
     },
     {
       "path": "404.html",
-      "sha256": "cc69f1841ec1f2281b692e9f25ca7310217f84c4710577f1c53db94919b70d9d",
-      "bytes": 1937
+      "sha256": "9d1f6f73e9f9f9ecfa076ca15b0e812e4f50fdc087cf1b2bf000c280a75bec27",
+      "bytes": 2170
     },
     {
       "path": "about/index.html",
-      "sha256": "677325c2af7d829fa6c5cfa9630cfe86bd38d499af7d1e67e957dfc4d1b07667",
-      "bytes": 3828
+      "sha256": "77511fadf77ae3b5ac9ad629b8bbe9e2454906304903455b64f4f8b784d92f7b",
+      "bytes": 3920
     },
     {
       "path": "articles/department-store-vip-benefits-comparison-2026/index.html",
-      "sha256": "5f2e812c07c79dedd9decfd5f7a32cf018185ba15e2a82b537c6d8441df7965a",
-      "bytes": 37412
+      "sha256": "b837ffe4efd9f815ba6136ddd94f76bd0d3c0b30ef5d2a2e76b0943fbb43c26e",
+      "bytes": 39406
     },
     {
       "path": "articles/department-store-vip-entry-comparison-2027/index.html",
-      "sha256": "04664d3cd6922920f0c6f179b65f69e5377267177e6407b4da60bf2923e7141e",
-      "bytes": 21828
+      "sha256": "2de9232b903ad30c28427e02c52c4857ce3d9204251d1ae4abd878675237bc85",
+      "bytes": 22601
     },
     {
       "path": "articles/hyundai-department-store-vip-2027/index.html",
-      "sha256": "1d2e00382febb12cab0149b7ddde5b614d1d906820bf91060916eb673add39c8",
-      "bytes": 24676
+      "sha256": "90b0c28bf830c73d3a8e58f8a6e66b517adbb96cc452acc4c7a74b9d3b2b6bde",
+      "bytes": 25687
     },
     {
       "path": "articles/lotte-department-store-vip-2027/index.html",
-      "sha256": "71dc0bfbf55bce9d2c4b6e596755565173b6267681e81cfd192b924838cefddf",
-      "bytes": 21547
+      "sha256": "3007870ec5e5b0051660f84235fe79faa0973cc907f201f1c44ffdacfc0545f0",
+      "bytes": 22732
     },
     {
       "path": "articles/naver-plus-annual-netflix-break-even/index.html",
-      "sha256": "630c0ee402e26b4a9d0e5dbbc57efdb11ecf062165a9cbf32c5d45aba62c24ae",
-      "bytes": 26515
+      "sha256": "5aff4845519fbb295c0625a80eaf98d8d2d425cc7f07cf5e01914d835c2ee1b8",
+      "bytes": 28100
     },
     {
       "path": "articles/shinsegae-department-store-vip-2027/index.html",
-      "sha256": "5b51c4678f20685048ac7f10d8595631e8fb0a6db37a9bb6cca80d279f22a427",
-      "bytes": 27363
+      "sha256": "e51f481dee70bd3019a84fbb6c34c03f985cc11ba545cd249b0bd746f2eadff7",
+      "bytes": 32469
     },
     {
       "path": "assets/css/styles.css",
-      "sha256": "5d9e8010708fb68dcc18a207e2acbeb9eb11c19768c9e6581912e27b947ea620",
-      "bytes": 35693
-    },
-    {
-      "path": "assets/icons/adsense-logo.png",
-      "sha256": "8557975054aca909587d2431ef408a1a977665841d48b407754b6262cff2e30a",
-      "bytes": 4322
-    },
-    {
-      "path": "assets/icons/adsense-logo.svg",
-      "sha256": "d962dc9007b2ee1e34b1c9ea4e489634b939afd3c0779f8d585541e26258e47e",
-      "bytes": 684
+      "sha256": "4a7be2e32c742af6224d71e787193ea8d5f953af08ddc17c57b7cb99d46b54fb",
+      "bytes": 37538
     },
     {
       "path": "assets/icons/favicon.svg",
@@ -84,33 +74,33 @@
     },
     {
       "path": "assets/js/site.js",
-      "sha256": "3bcb13ca4bb052b8db16537473b479636feabdbb9c2f06dad16fd57639609e7e",
-      "bytes": 22639
+      "sha256": "280775dffac9bdb9880079d475003ead8ce667a2e57d9039e37a74896015eac8",
+      "bytes": 24090
     },
     {
       "path": "categories/membership/index.html",
-      "sha256": "04032cb0ea29de65214113387b73c3f106afd2f02563b21f4b02c8bab83832ca",
-      "bytes": 5553
+      "sha256": "0e496f1dfd21b72851b3ef90dc69a23f55a899cfc2f2ca0267c75c9734576919",
+      "bytes": 5594
     },
     {
       "path": "corrections/index.html",
-      "sha256": "62b5529f5bb2e6e3ab70c2f7f21993bfe4e51c4a0f3cc895992a2cc0ffa517a3",
-      "bytes": 4234
+      "sha256": "b83fa6afbf45dda66263ab7ad7118d23578f930259c587a5c31ad82b4aa1226f",
+      "bytes": 4302
     },
     {
       "path": "index.html",
-      "sha256": "869437dd23b14ab4361a76b2c375066fa3318365932c96c4bf0cb752baff179d",
-      "bytes": 10144
+      "sha256": "197a0e3798fa48bc9963a5ea7e2494f6390de328f576ee018fdba118ff19f4e1",
+      "bytes": 10185
     },
     {
       "path": "methodology/index.html",
-      "sha256": "6cdcf79a93eb51a5707682f0235e85c3c000c40b98319a695c647d8160f74c8c",
-      "bytes": 4042
+      "sha256": "0f8536b9c24e57ada867c75dc18f366b1fd731419884475ccbcbcc7cfaba6a75",
+      "bytes": 4110
     },
     {
       "path": "privacy/index.html",
-      "sha256": "e7bb628ca13d6c01d3aab7de7748313d4aa37211ee4492c79004267eccd24dec",
-      "bytes": 5055
+      "sha256": "46f8d55fd6ab5fdc489c686e15ccbea4814a17eeb07fdc86a6ec1109e23120c9",
+      "bytes": 5123
     },
     {
       "path": "robots.txt",
@@ -124,8 +114,8 @@
     },
     {
       "path": "sources/index.html",
-      "sha256": "2aefa4d0dc8c34bd88e1c6e5437c3773cef1a58fe49e7da45ffeebb2610fec20",
-      "bytes": 17755
+      "sha256": "4078f00907afdc78323b93fef7a35729b7b0e7d081f2b6ddd0e3faed1c078c56",
+      "bytes": 17823
     }
   ]
 }

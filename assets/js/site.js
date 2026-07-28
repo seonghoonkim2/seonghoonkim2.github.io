@@ -3,23 +3,59 @@
   var menu = document.querySelector('[data-menu]');
 
   if (menuButton && menu) {
+    var menuHeader = menuButton.closest('.site-header');
+    if (menuHeader) menuHeader.classList.add('is-menu-enhanced');
+
+    function setMenuOpen(isOpen) {
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? '메뉴 닫기' : '메뉴 열기');
+      menu.classList.toggle('is-open', isOpen);
+    }
+
     menuButton.addEventListener('click', function () {
       var isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', String(!isOpen));
-      menu.classList.toggle('is-open', !isOpen);
+      setMenuOpen(!isOpen);
+    });
+
+    menu.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setMenuOpen(false);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuButton.focus();
+      }
     });
   }
 
   var copyButton = document.querySelector('[data-copy-url]');
   if (copyButton) {
+    var copyStatus = document.querySelector('[data-copy-status]');
     copyButton.addEventListener('click', function () {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) {
+        var unsupportedMessage = '자동 복사를 지원하지 않는 브라우저입니다. 주소창에서 주소를 복사해 주세요.';
+        if (copyStatus) copyStatus.textContent = unsupportedMessage;
+        copyButton.textContent = '주소창에서 복사해 주세요';
+        return;
+      }
       navigator.clipboard.writeText(window.location.href).then(function () {
         copyButton.textContent = '주소를 복사했어요';
+        if (copyStatus) copyStatus.textContent = '글 주소를 클립보드에 복사했습니다.';
         window.setTimeout(function () {
           copyButton.textContent = '글 주소 복사';
         }, 1800);
+      }).catch(function () {
+        copyButton.textContent = '복사하지 못했어요';
+        if (copyStatus) copyStatus.textContent = '주소를 복사하지 못했습니다. 주소창에서 직접 복사해 주세요.';
       });
     });
+  }
+
+  function revealResult(result) {
+    result.hidden = false;
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    result.scrollIntoView({behavior: reducedMotion ? 'auto' : 'smooth', block: 'nearest'});
   }
 
   var checklist = document.querySelectorAll('[data-check-item]');
@@ -85,8 +121,7 @@
         '<p>GREEN 계산용 인정액 ' + formatAmount(greenAmount) + '만원 = 오프라인 ' + formatAmount(offline) + '만원 + 온라인 인정 ' + formatAmount(recognizedOnline) + '만원</p>' +
         '<p>' + nextText + '</p>' + conditionText +
         '<small>이 결과는 입력값을 공식 금액 기준에 대입한 참고값이며 실제 선정 결과가 아닙니다.</small>';
-      result.hidden = false;
-      result.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+      revealResult(result);
     });
   }
 
@@ -116,7 +151,7 @@
       if (missingFields.length) {
         appendDecisionLine(result, 'strong', '입력하지 않은 항목이 있습니다.');
         appendDecisionLine(result, 'p', '모든 값을 입력한 뒤 다시 확인해 주세요.');
-        result.hidden = false;
+        revealResult(result);
         return;
       }
 
@@ -166,8 +201,7 @@
         result.appendChild(section);
       });
       appendDecisionLine(result, 'small', '이 결과는 입력값을 등록된 공식 기준에 대입한 참고값이며 최종 선정 결과가 아닙니다.');
-      result.hidden = false;
-      result.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+      revealResult(result);
     });
   });
 
@@ -311,8 +345,7 @@
         'small',
         'whole_cycles_only 정책: 환불·부분 개월 비례 계산 없이 완전한 결제 주기만 총액에 포함했습니다.'
       );
-      result.hidden = false;
-      result.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+      revealResult(result);
     });
   });
 
@@ -430,7 +463,7 @@
     errors.forEach(function (error) {
       appendDecisionLine(result, 'p', error);
     });
-    result.hidden = false;
+    revealResult(result);
   }
 
   function formatCost(value, unit) {

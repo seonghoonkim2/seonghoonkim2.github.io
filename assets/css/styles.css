@@ -153,9 +153,29 @@ input {
 
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
   outline: 3px solid var(--orange);
   outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main[tabindex="-1"]:focus {
+  outline: none;
 }
 
 .menu-button {
@@ -693,10 +713,13 @@ input:focus-visible {
   background: var(--surface);
 }
 
-.summary-box strong {
+.summary-box strong,
+.summary-box .summary-title {
   display: block;
+  margin-top: 0;
   margin-bottom: 12px;
   font-size: 18px;
+  line-height: 1.5;
 }
 
 .summary-box ul,
@@ -771,6 +794,12 @@ input:focus-visible {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--surface);
+  scrollbar-gutter: stable;
+  -webkit-overflow-scrolling: touch;
+}
+
+.comparison-table {
+  min-width: 640px;
 }
 
 table {
@@ -792,6 +821,15 @@ th {
   background: #f4efe6;
   font-size: 12px;
   letter-spacing: 0.02em;
+}
+
+tbody th {
+  color: var(--ink);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
 }
 
 tr:last-child td {
@@ -1438,6 +1476,8 @@ td strong {
   *,
   *::before,
   *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
 }
@@ -1945,7 +1985,8 @@ body {
   background: transparent;
 }
 
-.summary-box strong {
+.summary-box strong,
+.summary-box .summary-title {
   margin-bottom: 18px;
   font-size: 16px;
 }
@@ -2239,5 +2280,60 @@ th {
 
   .fact:last-child {
     border-bottom: 0;
+  }
+}
+
+/* Navigation remains usable if JavaScript does not load. JavaScript adds the
+   enhancement class only after the menu controller is ready. */
+@media (max-width: 680px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .menu-button {
+    display: none;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .site-nav {
+    position: static;
+    display: flex;
+    flex: 0 0 100%;
+    padding: 0 0 14px;
+    border: 0;
+    background: transparent;
+  }
+
+  .site-nav a {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .site-header.is-menu-enhanced .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .site-header.is-menu-enhanced .menu-button {
+    display: inline-flex;
+  }
+
+  .site-header.is-menu-enhanced .site-nav {
+    position: absolute;
+    top: 64px;
+    right: 14px;
+    left: 14px;
+    display: none;
+    padding: 14px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  .site-header.is-menu-enhanced .site-nav.is-open {
+    display: flex;
   }
 }
