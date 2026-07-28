@@ -327,9 +327,13 @@
     var fields = {};
     for (var fieldIndex = 0; fieldIndex < config.fields.length; fieldIndex += 1) {
       var field = config.fields[fieldIndex];
+      var hasMaximum = Boolean(field) && typeof field.max !== 'undefined';
       if (!field || typeof field.name !== 'string' || fields[field.name] ||
           !Number.isFinite(field.min) || !Number.isFinite(field.step) || field.step <= 0 ||
-          !Number.isFinite(field.default) || typeof field.required !== 'boolean') {
+          (hasMaximum && (!Number.isFinite(field.max) || field.max < field.min)) ||
+          !Number.isFinite(field.default) || field.default < field.min ||
+          (hasMaximum && field.default > field.max) ||
+          typeof field.required !== 'boolean') {
         return '숫자 입력 필드 설정이 올바르지 않습니다.';
       }
       fields[field.name] = field;
@@ -391,6 +395,10 @@
       }
       if (value < field.min) {
         errors.push(field.label + ': ' + field.min + field.unit + ' 이상을 입력해 주세요.');
+        return;
+      }
+      if (Number.isFinite(field.max) && value > field.max) {
+        errors.push(field.label + ': 최대 ' + field.max + field.unit + '까지 입력해 주세요.');
         return;
       }
       if (!stepAligned(value, field.min, field.step)) {
