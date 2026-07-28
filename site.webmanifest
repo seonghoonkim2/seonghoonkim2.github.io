@@ -1,0 +1,16 @@
+{
+  "name": "확인생활",
+  "short_name": "확인생활",
+  "description": "생활비와 멤버십의 숫자와 예외를 따져보는 매거진",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f1e9",
+  "theme_color": "#20231f",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

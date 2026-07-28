@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "deployment_mode": "staging",
+  "search_indexing": "blocked",
+  "adsense_code": "excluded",
+  "html_page_count": 13,
+  "file_count": 19,
+  "artifact_tree_sha256": "2ab0cb240f639be409be0fff191a958b3e02687bd6b328dbaaf512fae3f86086",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "235ae5aab83f7063880b010874b507a17523f9a79befd8ecfa0a29e8ec62df1e",
+      "bytes": 69
+    },
+    {
+      "path": "about/index.html",
+      "sha256": "677325c2af7d829fa6c5cfa9630cfe86bd38d499af7d1e67e957dfc4d1b07667",
+      "bytes": 3828
+    },
+    {
+      "path": "articles/department-store-vip-benefits-comparison-2026/index.html",
+      "sha256": "8e0acc0867a89c574b3299f00f7c8b403e576349164bed150203bb6510436f14",
+      "bytes": 36146
+    },
+    {
+      "path": "articles/department-store-vip-entry-comparison-2027/index.html",
+      "sha256": "fb5c6dabb93a6bf698f468776662e355d50b2aab256997ccead000636fdc2bd6",
+      "bytes": 19272
+    },
+    {
+      "path": "articles/hyundai-department-store-vip-2027/index.html",
+      "sha256": "1d3ce0feed6ce376a2616fa7f8e363ce11deb38bc9e31aff2734ed59f4b51505",
+      "bytes": 24641
+    },
+    {
+      "path": "articles/lotte-department-store-vip-2027/index.html",
+      "sha256": "275e7a0114dfc2f33454cdae19a2d47bace6b118f4d35afdc5d3223c126741bf",
+      "bytes": 21551
+    },
+    {
+      "path": "articles/naver-plus-annual-netflix-break-even/index.html",
+      "sha256": "16585cbe83048987486b15df6d8128912614957b220f40476339707114b3cf3f",
+      "bytes": 23073
+    },
+    {
+      "path": "articles/shinsegae-department-store-vip-2027/index.html",
+      "sha256": "5a2d05922279360553d688d7c6707103334b3d3f9bf114e21ee58d596e93fdda",
+      "bytes": 27367
+    },
+    {
+      "path": "assets/css/styles.css",
+      "sha256": "5d9e8010708fb68dcc18a207e2acbeb9eb11c19768c9e6581912e27b947ea620",
+      "bytes": 35693
+    },
+    {
+      "path": "assets/icons/favicon.svg",
+      "sha256": "15edcd86034375eb6c212280871ed78f47402cfbb02aebb7113e857bc6b43ecf",
+      "bytes": 264
+    },
+    {
+      "path": "assets/js/site.js",
+      "sha256": "70a2c1e820c0f4b2b087cd3b75d236cfc24f7688e5d1e5e46ec9f59849add574",
+      "bytes": 22196
+    },
+    {
+      "path": "categories/membership/index.html",
+      "sha256": "5ec5bed3277d505151d2630400855c671843005277a09c827cc577c4061016fc",
+      "bytes": 5531
+    },
+    {
+      "path": "corrections/index.html",
+      "sha256": "16b22481e0e21e94c292f0995d709457c34161c7a5ab21d4ed8f7b5162dbb83b",
+      "bytes": 3445
+    },
+    {
+      "path": "index.html",
+      "sha256": "ea2b00163a78d7b9dfe03ea29616a3e12cb8249552f54b4d2de4f9cc446120ef",
+      "bytes": 10122
+    },
+    {
+      "path": "methodology/index.html",
+      "sha256": "6cdcf79a93eb51a5707682f0235e85c3c000c40b98319a695c647d8160f74c8c",
+      "bytes": 4042
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "63a10aea877ee50fd4987333b041fd88abe2c17444ba43c2a2a70f44bf1cfe5a",
+      "bytes": 4487
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "bytes": 26
+    },
+    {
+      "path": "site.webmanifest",
+      "sha256": "b1a350b545a52c3ad8fbefbee50bfb94ac0b4c402fd49baa9030b464d6b406df",
+      "bytes": 382
+    },
+    {
+      "path": "sources/index.html",
+      "sha256": "3932bbddc0a0f9f067d7265b0f7868aace0d76e3b710ffcb5397060b0db43c14",
+      "bytes": 16227
+    }
+  ]
+}
