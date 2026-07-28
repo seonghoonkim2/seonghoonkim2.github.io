@@ -3,14 +3,29 @@
   "deployment_mode": "staging",
   "search_indexing": "blocked",
   "adsense_code": "excluded",
-  "html_page_count": 13,
-  "file_count": 19,
-  "artifact_tree_sha256": "2ab0cb240f639be409be0fff191a958b3e02687bd6b328dbaaf512fae3f86086",
+  "html_page_count": 14,
+  "file_count": 24,
+  "artifact_tree_sha256": "d138481a9560fdd95296619372f0f047ec3d1dd059640193154c15e275e8f811",
   "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "8b09e7df09fc7534371988062769ee427af2954a02c04c763e8a8005be0f2be4",
+      "bytes": 46
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/correction.yml",
+      "sha256": "9c0eed332bd42da2608d5cec8af91a28aa09efdebfb871b3fb31c9c11989ddfd",
+      "bytes": 3174
+    },
     {
       "path": ".nojekyll",
       "sha256": "235ae5aab83f7063880b010874b507a17523f9a79befd8ecfa0a29e8ec62df1e",
       "bytes": 69
+    },
+    {
+      "path": "404.html",
+      "sha256": "cc69f1841ec1f2281b692e9f25ca7310217f84c4710577f1c53db94919b70d9d",
+      "bytes": 1937
     },
     {
       "path": "about/index.html",
@@ -53,6 +68,16 @@
       "bytes": 35693
     },
     {
+      "path": "assets/icons/adsense-logo.png",
+      "sha256": "8557975054aca909587d2431ef408a1a977665841d48b407754b6262cff2e30a",
+      "bytes": 4322
+    },
+    {
+      "path": "assets/icons/adsense-logo.svg",
+      "sha256": "d962dc9007b2ee1e34b1c9ea4e489634b939afd3c0779f8d585541e26258e47e",
+      "bytes": 684
+    },
+    {
       "path": "assets/icons/favicon.svg",
       "sha256": "15edcd86034375eb6c212280871ed78f47402cfbb02aebb7113e857bc6b43ecf",
       "bytes": 264
@@ -69,8 +94,8 @@
     },
     {
       "path": "corrections/index.html",
-      "sha256": "16b22481e0e21e94c292f0995d709457c34161c7a5ab21d4ed8f7b5162dbb83b",
-      "bytes": 3445
+      "sha256": "62b5529f5bb2e6e3ab70c2f7f21993bfe4e51c4a0f3cc895992a2cc0ffa517a3",
+      "bytes": 4234
     },
     {
       "path": "index.html",
@@ -84,8 +109,8 @@
     },
     {
       "path": "privacy/index.html",
-      "sha256": "63a10aea877ee50fd4987333b041fd88abe2c17444ba43c2a2a70f44bf1cfe5a",
-      "bytes": 4487
+      "sha256": "e7bb628ca13d6c01d3aab7de7748313d4aa37211ee4492c79004267eccd24dec",
+      "bytes": 5055
     },
     {
       "path": "robots.txt",
@@ -99,8 +124,8 @@
     },
     {
       "path": "sources/index.html",
-      "sha256": "3932bbddc0a0f9f067d7265b0f7868aace0d76e3b710ffcb5397060b0db43c14",
-      "bytes": 16227
+      "sha256": "e098ce3fe733cd05746baf314db1366b42ebecfe6ba43656d7c3e2c21899af92",
+      "bytes": 15685
     }
   ]
 }
