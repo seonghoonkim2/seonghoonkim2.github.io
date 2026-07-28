@@ -680,12 +680,14 @@ main[tabindex="-1"]:focus {
   min-width: 0;
 }
 
-.article-main > section {
+.article-main > section,
+.article-main > .content-block {
   padding: 48px 0;
   border-bottom: 1px solid var(--line);
 }
 
-.article-main > section:first-child {
+.article-main > section:first-child,
+.article-main > .content-block:first-child {
   padding-top: 0;
 }
 
@@ -1955,7 +1957,8 @@ body {
   padding-top: 58px;
 }
 
-.article-main > section {
+.article-main > section,
+.article-main > .content-block {
   padding: 44px 0;
   scroll-margin-top: 92px;
 }
